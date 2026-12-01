@@ -30,3 +30,18 @@ class Solution:
                 right = mid
 
         return left
+'''
+Brute-force code
+class Solution:
+    def nthUglyNumber(self, n, a, b, c):
+        count = 0
+        num = 0
+
+        while count < n:
+            num += 1
+
+            if num % a == 0 or num % b == 0 or num % c == 0:
+                count += 1
+
+        return num
+'''

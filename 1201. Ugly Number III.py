@@ -45,3 +45,18 @@ class Solution:
 
         return num
 '''
+def main():
+    n = int(input("Enter n: "))
+    a = int(input("Enter a: "))
+    b = int(input("Enter b: "))
+    c = int(input("Enter c: "))
+
+    obj = Solution()
+    result = obj.nthUglyNumber(n, a, b, c)
+
+    print("Nth ugly number:", result)
+
+
+if __name__ == "__main__":
+    main()
+    
